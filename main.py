@@ -9,7 +9,7 @@ J=[]
 for s in range(64):
  r,f=s>>3,s&7;J.append([((r+d)*8+f+e,(r+2*d)*8+f+2*e,d)for d,e in((1,-1),(1,1),(-1,-1),(-1,1))if 0<=r+2*d<8 and 0<=f+2*e<8])
 NA=0xFEFEFEFEFEFEFEFE;NH=0x7F7F7F7F7F7F7F7F;DK=0xAA55AA55AA55AA55;MK=(1<<64)-1
-N=0;B=40000;TT={};KL=[[0,0]for _ in range(128)]
+N=0;B=60000;TT={};KL=[[0,0]for _ in range(128)]
 class X(Exception):pass
 def P(p):
  t,s,n=p.split();b=[0,0,0,0]
@@ -55,7 +55,7 @@ def E(a,b,c,d,k):
 def S(a,b,c,d,k,D,A2,B2,p):
  global N;N+=1
  if(N&1023)==0 and N>B:raise X
- if D<=0:return T(a,b,c,d,k,A2,B2,10)
+ if D<=0:return T(a,b,c,d,k,A2,B2,12)
  z=(a,b,c,d,k);t=TT.get(z);M=None
  if t and t[0]>=D:
   if t[1]==0:return t[2]
